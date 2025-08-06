@@ -1,18 +1,19 @@
 import React from 'react';
 import { Routes, Route } from 'react-router-dom';
-import NavBar from './components/navBar';
 import Landing from './pages/Landing';
 import SignUp from './pages/SignUp';
+import NavBar from './components/NavBar'
 import SignIn from './pages/SignIn';
 import Register from './pages/Register';
 import AdminDashboard from './pages/dashboards/AdminDashboard';
 import StudentDashboard from './pages/dashboards/StudentDashboard';
 import TeacherDashboard from './pages/dashboards/TeacherDashboard';
 
+
 const App = () => {
   return (
     <>
-      <NavBar />
+     <NavBar/>
       <Routes>
         <Route path="/" element={<Landing />} />
         <Route path="/signup" element={<SignUp />} />
