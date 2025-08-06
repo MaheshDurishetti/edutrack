@@ -1,12 +1,21 @@
-import React from 'react';
+import React, { useState,useEffect } from 'react';
 import './AdminDashboard.css';
 
 const AdminDashboard = () => {
+  const [userName,setUserName]=useState(null);
+   useEffect(() => {
+    const userData = localStorage.getItem("user");
+    if (userData) {
+      const user=JSON.parse(userData);
+      setUserName(user.name);
+    }
+  }, []);
   return (
     <div className="admin-dashboard">
+      
       <div className="dashboard-header">
         <h1>Admin Dashboard</h1>
-        <p>Welcome, Admin! Manage your platform from here.</p>
+        <p>Welcome, {userName} Manage your platform from here.</p>
       </div>
       
       <div className="dashboard-stats">

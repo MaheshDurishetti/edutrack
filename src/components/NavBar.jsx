@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import logo from '../assets/react.svg';
+import logo from '../assets/icon.png';
 import '../App.css';
 import { Link } from 'react-router-dom';
 
