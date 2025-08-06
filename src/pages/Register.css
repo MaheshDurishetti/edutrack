@@ -1,0 +1,43 @@
+/* Register Page Styles */
+.register-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 2rem;
+  margin: 4rem auto;
+  max-width: 900px;
+  flex-wrap: wrap;
+}
+.register-box {
+  background: #f7fafd;
+  border-radius: 14px;
+  box-shadow: 0 4px 24px rgba(0,216,255,0.08);
+  padding: 2.5rem 2rem;
+  flex: 1 1 300px;
+  min-width: 260px;
+  text-align: center;
+}
+.register-box h2 {
+  color: #00bcd4;
+  margin-bottom: 1rem;
+}
+.register-box p {
+  color: #444;
+  margin-bottom: 2rem;
+}
+.register-btn {
+  display: inline-block;
+  background: #00d8ff;
+  color: #fff;
+  border: none;
+  padding: 0.75rem 2rem;
+  font-size: 1.1rem;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: bold;
+  text-decoration: none;
+  transition: background 0.2s;
+}
+.register-btn:hover {
+  background: #009ec3;
+}

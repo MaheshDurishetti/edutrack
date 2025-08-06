@@ -1,0 +1,46 @@
+/* Auth Form Styles */
+.auth-form-container {
+  max-width: 400px;
+  margin: 4rem auto;
+  background: #f7fafd;
+  padding: 2.5rem 2rem;
+  border-radius: 14px;
+  box-shadow: 0 4px 24px rgba(0,216,255,0.08);
+  text-align: center;
+}
+.auth-form-container h2 {
+  margin-bottom: 1.5rem;
+  color: #00bcd4;
+}
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+.auth-form input,
+.auth-form select {
+  padding: 0.75rem 1rem;
+  border: 1px solid #b2ebf2;
+  border-radius: 6px;
+  font-size: 1rem;
+  outline: none;
+  transition: border 0.2s;
+}
+.auth-form input:focus,
+.auth-form select:focus {
+  border: 1.5px solid #00d8ff;
+}
+.auth-form button {
+  background: #00d8ff;
+  color: #fff;
+  border: none;
+  padding: 0.75rem;
+  font-size: 1.1rem;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.2s;
+}
+.auth-form button:hover {
+  background: #009ec3;
+}
